@@ -32,10 +32,10 @@ Now building toward Cloud → DevSecOps. Daily driver: Alpine Linux (musl, OpenR
 **Contact**
 
 - Email: [fauzi@faustzero.one](mailto:fauzi@faustzero.one)
-<!--  - GPG: `208B BBCA 15E8 482C 122C  A9E6 D07C 12C5 79E6 2A8C` -->
-<!--  - Import: `curl -sL https://github.com/faustzero1.gpg | gpg --import` -->
 - Website: [faustzero.one](https://faustzero.one)
 - LinkedIn: [in/faustzero1](https://www.linkedin.com/in/faustzero1/)
 - Codeberg mirror: [codeberg.org/faustzero1](https://codeberg.org/faustzero1)
+<!--  - GPG: `208B BBCA 15E8 482C 122C  A9E6 D07C 12C5 79E6 2A8C` -->
+<!--  - Import: `curl -sL https://github.com/faustzero1.gpg | gpg --import` -->
 
 *Keep Moving Forward.*
