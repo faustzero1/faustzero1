@@ -15,7 +15,7 @@ Now building toward Cloud → DevSecOps. Daily driver: Alpine Linux (musl, OpenR
 
 **Now building**
 
-- **Cloud Resume Challenge**: AWS + Terraform + GitHub Actions *(in progress)*
+- **[Cloud Resume Challenge](https://github.com/faustzero1/cloud-resume-challenge)**: AWS + Terraform + GitHub Actions *(in progress)*
 - **[TIL](https://github.com/faustzero1/TIL)**: one thing learned, every day
 - **[faustzero.one](https://faustzero.one)**: personal site & blog
 
